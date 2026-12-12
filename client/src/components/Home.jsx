@@ -38,7 +38,7 @@ export default function Home({ sections: s }) {
             </div>
             <div className="prose">
               <p><strong>Supplies are sometimes donated.</strong> Local businesses and neighbors often give materials for a project. Have supplies to share?</p>
-              <div className="btn-row"><Btn to="/pickup" kind="ghost">Offer supplies</Btn><Btn to="/apply" kind="ghost">Apply for help</Btn></div>
+              <div className="btn-row"><Btn to="/pickup">Offer supplies</Btn><Btn to="/apply">Apply for help</Btn></div>
             </div>
           </div>
           <ul className="stats">{gb.highlights.map((h) => <li key={h.label} className="stat"><strong>{h.label}</strong><span>{h.text}</span></li>)}</ul>
