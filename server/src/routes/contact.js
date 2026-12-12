@@ -21,6 +21,7 @@ function validate(body) {
     name: str(body.name),
     email: str(body.email),
     phone: str(body.phone),
+    address: str(body.address).slice(0, 300),
     topic: TOPICS.includes(body.topic) ? body.topic : 'general',
     message: str(body.message),
   };

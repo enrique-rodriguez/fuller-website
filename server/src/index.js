@@ -7,6 +7,7 @@ import { connectDb } from './db.js';
 import { seedContent } from './seed.js';
 import contentRoutes from './routes/content.js';
 import contactRoutes from './routes/contact.js';
+import photoRoutes from './routes/photos.js';
 
 const PORT = Number(process.env.PORT) || 5000;
 const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27017/fuller_center';
@@ -26,6 +27,7 @@ app.get('/api/health', (_req, res) => {
 
 app.use('/api/content', contentRoutes);
 app.use('/api/contact', contactRoutes);
+app.use('/api/photos', photoRoutes);
 
 app.use('/api', (_req, res) => res.status(404).json({ error: 'Not found' }));
 

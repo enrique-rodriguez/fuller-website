@@ -23,6 +23,10 @@ services:
       NODE_ENV: production
       PORT: 5000
       MONGO_URI: mongodb://mongo:27017/fuller_center
+      # Google Drive photo galleries (see README). Leave blank to use the built-in photos.
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+      DRIVE_FOLDER_REUSE: ${DRIVE_FOLDER_REUSE:-}
+      DRIVE_FOLDER_PROJECTS: ${DRIVE_FOLDER_PROJECTS:-}
     depends_on:
       mongo:
         condition: service_healthy
